@@ -1,4 +1,4 @@
-# Retail and E-Commerce Business Intelligence System (Power BI)
+# Retail and E-Commerce Business Intelligence System (Data Analytics Project)
 
 An end-to-end Business Intelligence and Data Analytics solution built in **Microsoft Power BI Desktop** using the **Online Retail II** dataset (`1,067,371` raw transactions across 2009–2011). The system transforms multi-year international retail data into an interactive, five-page executive dashboard covering sales performance, product demand, customer retention, geographical distribution, and time-intelligence trends.
 
